@@ -1,0 +1,16 @@
+bin/TreeRingConcProfMod_win_debug.exe
+bin/TreeRingConcProfMod_win_debug.exp
+bin/TreeRingConcProfMod_win_debug.lib
+bin/TreeRingConcProfMod_win.exe
+bin/TreeRingConcProfMod_win.exp
+bin/TreeRingConcProfMod_win.lib
+bin/TreeRingConcProfMod_win.zip
+bin/Rdata.json
+
+bin/output/*
+
+dll/
+
+obj/
+
+.vs/
